@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Vibe Tunes</title>
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1 class="glow-text">VibeTunes</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for tracks, artists...">
+                <button id="searchBtn">Search</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- Main Player -->
+            <section class="player-section">
+                <div class="cover-wrapper">
+                    <img id="coverImage" src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=400" alt="Album Cover">
+                </div>
+                <h2 id="songTitle">Ready to Vibe?</h2>
+                <h3 id="artistName">Search to start listening</h3>
+                
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <div class="controls">
+                    <button id="prevBtn" class="control-btn">⏮</button>
+                    <button id="playBtn" class="control-btn play-btn">▶️</button>
+                    <button id="nextBtn" class="control-btn">⏭</button>
+                </div>
+                
+                <!-- Hidden Audio Element -->
+                <audio id="audioPlayer"></audio>
+            </section>
+
+            <!-- Top Tracks -->
+            <section class="top-tracks-section">
+                <h2>Top Tracks</h2>
+                <div class="tracks-scroll" id="tracksScroll">
+                    <!-- Track cards will be injected here via JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+
+    <script src="/script.js"></script>
+</body>
+</html>
